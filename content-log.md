@@ -14,3 +14,4 @@
 | 2026-11-26 | POST (angle A) | « Je suis d'accord. » Et après ? (TCF/TEF Canada, in French) — transcript teardown carousel | content/2026-11-26-post/ |
 | 2026-11-29 | REEL (EP. 03) | « Je suis d'accord. » Et après ? (TCF/TEF Canada, in French) — "… et après ?" timer reel with rerun on the route | content/2026-11-29-reel/ |
 | 2026-12-01 | POST (angle B) | « Je suis d'accord. » Et après ? (TCF/TEF Canada, in French) — save-this phrase bank + blank avis/raison/exemple/donc grid carousel | content/2026-12-01-post/ |
+| 2026-12-02 | IDEAS | 5 options; recommended: You said "very" nine times. (IELTS, vocabulary) | content/2026-12-02-ideas/ |

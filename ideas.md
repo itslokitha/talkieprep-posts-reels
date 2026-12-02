@@ -15,3 +15,10 @@ Unused ideas from Day 1 land here. Copy one into MY IDEA in next-idea.md to use 
 - **„Ja, gute Idee." ×10 is not a conversation.** — Goethe B1 Sprechen, plan-together task (German). Interaction: suggest, react, disagree politely, decide. Day 2: A vs B dialogue. Reel hook: "Ja. Ja. Gute Idee. Ja. 💀". Day 4: "Stop saying X / say this instead".
 - **Mente en blanco? Di esto.** — DELE A2–B2 (Spanish). Fluency: Spanish phrases to buy time (Pues… a ver…, ¿Cómo lo diría?, Lo que quiero decir es que…). Day 2: phrases-for-a-blank-mind carousel. Reel hook: "4 seconds of silence and counting ⏱️". Day 4: transcript teardown.
 - **The first time you hear yourself answer shouldn't be test day.** — All exams, language chips. Nerves/mindset: rehearsing in your head isn't speaking practice. Day 2: myth-bust list. Reel hook: "Speaking exam simulator. Mic ready? 🎙️". Day 4: 7-day plan.
+
+## From 2026-12-02
+
+- **"Soy aburrido." You just called yourself boring. 💀** — DELE A2–B2 (Spanish). Ser vs estar pairs that change meaning (aburrido, listo, malo). Day 2: A vs B "which one did you mean?". Reel hook: "You just told the examiner you're boring 💀". Day 4: red-pen marked answer (cream post).
+- **„Ich will einen Kaffee." Sounds like a demand.** — Goethe A2–B1 (German). Register: „Ich will" → „Ich hätte gern / Ich würde gern / Könnten Sie…?". Day 2: "Stop saying X / say this instead". Reel hook: "Same request. Twice. Which one sounds polite? 🇩🇪". Day 4: save-this phrase bank.
+- **Tu ou vous ? Choisissez. Et gardez-le.** — DELF A2–B1, TCF/TEF Canada role-play (French, fully in French). Keep one register through the role-play. Day 2: transcript teardown with switches in coral. Reel hook: « Vous… tu… vous… » 💀. Day 4: quiz "Tu ou vous ?".
+- **Made a mistake mid-sentence? Fix it. Keep going.** — All exams, language chips. Nerves: calm self-correction phrases in 4 languages. Day 2: myth-bust list. Reel hook: "You hear the mistake. 3… 2… 1… what now?". Day 4: phrase card per language.
