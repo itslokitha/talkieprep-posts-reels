@@ -16,3 +16,4 @@
 | 2026-12-01 | POST (angle B) | « Je suis d'accord. » Et après ? (TCF/TEF Canada, in French) — save-this phrase bank + blank avis/raison/exemple/donc grid carousel | content/2026-12-01-post/ |
 | 2026-12-02 | IDEAS | 5 options; recommended: You said "very" nine times. (IELTS, vocabulary) | content/2026-12-02-ideas/ |
 | 2026-12-03 | POST (angle A) | You said "very" nine times. (IELTS, vocabulary) — "Stop saying X / say this instead" upgrades carousel | content/2026-12-03-post/ |
+| 2026-12-04 | REEL (EP. 04) | You said "very" nine times. (IELTS, vocabulary) — live practice transcript "very" counter reel with word swaps and replay | content/2026-12-04-reel/ |
