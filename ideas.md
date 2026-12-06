@@ -22,3 +22,10 @@ Unused ideas from Day 1 land here. Copy one into MY IDEA in next-idea.md to use 
 - **„Ich will einen Kaffee." Sounds like a demand.** — Goethe A2–B1 (German). Register: „Ich will" → „Ich hätte gern / Ich würde gern / Könnten Sie…?". Day 2: "Stop saying X / say this instead". Reel hook: "Same request. Twice. Which one sounds polite? 🇩🇪". Day 4: save-this phrase bank.
 - **Tu ou vous ? Choisissez. Et gardez-le.** — DELF A2–B1, TCF/TEF Canada role-play (French, fully in French). Keep one register through the role-play. Day 2: transcript teardown with switches in coral. Reel hook: « Vous… tu… vous… » 💀. Day 4: quiz "Tu ou vous ?".
 - **Made a mistake mid-sentence? Fix it. Keep going.** — All exams, language chips. Nerves: calm self-correction phrases in 4 languages. Day 2: myth-bust list. Reel hook: "You hear the mistake. 3… 2… 1… what now?". Day 4: phrase card per language.
+
+## From 2026-12-06
+
+- **„Pero" or „perro"? The examiner heard a dog. 🐶** — DELE A2–B2 (Spanish). Pronunciation: single r vs rolled rr changes the word (pero/perro, caro/carro, cero/cerro). Day 2: A vs B "which one did you say?". Reel hook: "You said 'dog'. Twice. 🔊". Day 4: quiz "1, 2 or 3?"
+- **Don't describe the photos. Compare them.** — Cambridge B2 First Speaking Part 2 (English). Exam format: long turn, compare two photos and answer the question. Day 2: A vs B "which scores higher?". Reel hook: "1 minute. 2 photos. You spent 50 seconds on the first one. ⏱️". Day 4: "Stop saying X / say this instead".
+- **« Est-ce que… Est-ce que… Est-ce que… » Variez vos questions.** — TEF Canada EO Section A (French, fully in French). Vary question forms + polite openers. Day 2: transcript teardown. Reel hook: « Est-ce que… est-ce que… est-ce que… 💀 ». Day 4: phrase bank.
+- **The examiner doesn't care if your opinion is boring.** — All exams, language chips. Mindset/myth-bust: exams assess language, not originality. Day 2: myth-bust list. Reel hook: "4 seconds of silence. Looking for a clever answer. ⏱️". Day 4: A vs B.
