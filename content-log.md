@@ -20,3 +20,4 @@
 | 2026-12-05 | POST (angle B) | You said "very" nine times. (IELTS, vocabulary) — quiz "1, 2 or 3?" carousel: very / absolutely / really with normal vs strong adjectives | content/2026-12-05-post/ |
 | 2026-12-06 | IDEAS | 5 options; recommended: Your Goethe B1 presentation has 5 slides. Learn the 5 openers. (Goethe B1 Sprechen Teil 2, German) | content/2026-12-06-ideas/ |
 | 2026-12-08 | POST (angle A) | Your Goethe B1 presentation has 5 slides. Learn the 5 openers. (Goethe B1 Sprechen Teil 2, German) — slide-by-slide opener cards carousel ("5 slides. 5 openers.") | content/2026-12-08-post/ |
+| 2026-12-09 | REEL (EP. 05) | Your Goethe B1 presentation has 5 slides. Learn the 5 openers. (Goethe B1 Sprechen Teil 2, German) — "Folie 3. Your mind goes blank." practice transcript reel with silence counter, rewind and all 5 openers | content/2026-12-09-reel/ |
