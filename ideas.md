@@ -29,3 +29,10 @@ Unused ideas from Day 1 land here. Copy one into MY IDEA in next-idea.md to use 
 - **Don't describe the photos. Compare them.** — Cambridge B2 First Speaking Part 2 (English). Exam format: long turn, compare two photos and answer the question. Day 2: A vs B "which scores higher?". Reel hook: "1 minute. 2 photos. You spent 50 seconds on the first one. ⏱️". Day 4: "Stop saying X / say this instead".
 - **« Est-ce que… Est-ce que… Est-ce que… » Variez vos questions.** — TEF Canada EO Section A (French, fully in French). Vary question forms + polite openers. Day 2: transcript teardown. Reel hook: « Est-ce que… est-ce que… est-ce que… 💀 ». Day 4: phrase bank.
 - **The examiner doesn't care if your opinion is boring.** — All exams, language chips. Mindset/myth-bust: exams assess language, not originality. Day 2: myth-bust list. Reel hook: "4 seconds of silence. Looking for a clever answer. ⏱️". Day 4: A vs B.
+
+## From 2026-12-13
+
+- **IELTS Part 3 isn't about you anymore.** — IELTS Speaking Part 3 (English). Structure: zoom out from "I" to people in general, then an example. Day 2: A vs B "which scores higher?". Reel hook: "Part 3 question. You answered about your cousin. 💀". Day 4: "zoom-out" phrase bank.
+- **You're allowed to ask them to repeat the question.** — All exams, language chips. Nerves: one calm repeat phrase in 4 languages instead of guessing. Day 2: myth-bust list. Reel hook: "You didn't catch the question. 3… 2… 1… ⏱️". Day 4: phrase card per language.
+- **« Présentez-vous. » Votre texte appris par cœur, ça s'entend.** — TCF Canada Tâche 1, entretien dirigé (French, fully in French). Memorised self-intro vs 4 key points ready for follow-ups. Day 2: "What I prepared vs what came out". Reel hook: « Récité. Parfait. Et puis : "Pourquoi le Canada ?" 💀 ». Day 4: fill-in prep sheet.
+- **You knew the word. You froze on the number.** — All exams, language chips. Vocabulary: saying years, prices and ages out loud (FR 70/80/90, DE einundzwanzig). Day 2: quiz "Say it out loud: 1, 2 or 3?". Reel hook: "Say this year out loud. Now. 2019. ⏱️". Day 4: number cheat sheet per language.
