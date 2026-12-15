@@ -23,3 +23,4 @@
 | 2026-12-09 | REEL (EP. 05) | Your Goethe B1 presentation has 5 slides. Learn the 5 openers. (Goethe B1 Sprechen Teil 2, German) — "Folie 3. Your mind goes blank." practice transcript reel with silence counter, rewind and all 5 openers | content/2026-12-09-reel/ |
 | 2026-12-12 | POST (angle B) | Your Goethe B1 presentation has 5 slides. Learn the 5 openers. (Goethe B1 Sprechen Teil 2, German) — "red pen" marked Folie 4 answer, cream editorial carousel (labels → sentences, dass/weil verb to the end) | content/2026-12-12-post/ |
 | 2026-12-13 | IDEAS | 5 options; recommended: "No creo que es…" One word is costing you. (DELE B1–B2, Spanish, subjunctive after negated opinion verbs) | content/2026-12-13-ideas/ |
+| 2026-12-15 | POST (angle A) | "No creo que es…" One word is costing you. (DELE B1–B2, Spanish, subjunctive after negated opinion verbs) — A vs B "which scores higher?" carousel, one pair per slide + flip-rule table | content/2026-12-15-post/ |
