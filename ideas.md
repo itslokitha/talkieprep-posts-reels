@@ -36,3 +36,7 @@ Unused ideas from Day 1 land here. Copy one into MY IDEA in next-idea.md to use 
 - **You're allowed to ask them to repeat the question.** — All exams, language chips. Nerves: one calm repeat phrase in 4 languages instead of guessing. Day 2: myth-bust list. Reel hook: "You didn't catch the question. 3… 2… 1… ⏱️". Day 4: phrase card per language.
 - **« Présentez-vous. » Votre texte appris par cœur, ça s'entend.** — TCF Canada Tâche 1, entretien dirigé (French, fully in French). Memorised self-intro vs 4 key points ready for follow-ups. Day 2: "What I prepared vs what came out". Reel hook: « Récité. Parfait. Et puis : "Pourquoi le Canada ?" 💀 ». Day 4: fill-in prep sheet.
 - **You knew the word. You froze on the number.** — All exams, language chips. Vocabulary: saying years, prices and ages out loud (FR 70/80/90, DE einundzwanzig). Day 2: quiz "Say it out loud: 1, 2 or 3?". Reel hook: "Say this year out loud. Now. 2019. ⏱️". Day 4: number cheat sheet per language.
+
+## From 2026-12-25
+
+- **Answer the question they asked. Not the one you prepared.** — Job interviews (English, TalkiePrep Interview). Structure: hearing a keyword and launching into a memorised answer. Day 2: A vs B "What they asked vs what you answered". Reel hook: "Still answering a different question. ⏱️". Day 4: "The 3-second pause" how-to.
