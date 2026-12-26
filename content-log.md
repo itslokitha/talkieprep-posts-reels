@@ -31,3 +31,4 @@
 | 2026-12-23 | REEL (EP. 07) | The interviewer has heard your answer before. This morning. (TalkiePrep Interview) — "What's your biggest weakness? Don't say it." practice interview reel: "I'm a perfectionist" boxed coral, rewind, real answer with ticks, practice notes | content/2026-12-23-reel/ |
 | 2026-12-24 | POST (angle B) | The interviewer has heard your answer before. This morning. (TalkiePrep Interview) — "red pen" interviewer's notepad, cream editorial carousel: one "difficult customer" answer, four notes, rewritten | content/2026-12-24-post/ |
 | 2026-12-25 | IDEAS | Developed MY IDEA (round 2 of 2, interviews, aimed at HR + job seekers): You can't hear a CV. (TalkiePrep Hire + TalkiePrep Interview) | content/2026-12-25-ideas/ |
+| 2026-12-26 | POST (angle A) | You can't hear a CV. (TalkiePrep Hire + TalkiePrep Interview) — "CV line → ask this → listen for" interviewer's cheat sheet carousel for HR, 4 lines | content/2026-12-26-post/ |
