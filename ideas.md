@@ -40,3 +40,10 @@ Unused ideas from Day 1 land here. Copy one into MY IDEA in next-idea.md to use 
 ## From 2026-12-25
 
 - **Answer the question they asked. Not the one you prepared.** — Job interviews (English, TalkiePrep Interview). Structure: hearing a keyword and launching into a memorised answer. Day 2: A vs B "What they asked vs what you answered". Reel hook: "Still answering a different question. ⏱️". Day 4: "The 3-second pause" how-to.
+
+## From 2026-12-29
+
+- **„Ich bekomme Krankenschwester." You're not becoming a nurse.** — Goethe A2–B1 (German). False friends (bekommen, Chef, eventuell, aktuell, Gymnasium, spenden). Day 2: myth-bust list "You said / They heard". Reel hook: "You said 'my chef.' They heard 'my boss.' 💀". Day 4: red-pen marked self-introduction (cream post).
+- **« Ils ont » ou « ils sont » ? Un seul son. Deux phrases.** — DELF A2–B2, TCF, TEF (French, fully in French). Pronunciation: liaisons that change meaning. Day 2: A vs B. Reel hook: « Ils ont faim. Ils sont faim ? Un son change tout. 💀 ». Day 4: quiz « 1, 2 ou 3 ? ».
+- **You did all the talking. That's not a good sign.** — Cambridge B2 First Speaking Part 3 (English). Exam format: collaborate, hand over, decide together. Day 2: transcript teardown with talk-time bar. Reel hook: "2 minutes. 2 people. Only one is talking. ⏱️". Day 4: hand-over phrase bank.
+- **"Practise speaking more" is not a resolution.** — All exams, language chips. Mindset, best in early January: vague goals vs one recorded minute a day. Day 2: "Stop saying X / say this instead". Reel hook: "Your 2027 goal: 'speak better.' Better how?". Day 4: fill-in goal sheet.
