@@ -35,3 +35,4 @@
 | 2026-12-27 | REEL (EP. 08) | You can't hear a CV. (TalkiePrep Hire + TalkiePrep Interview) — "CV: 'Excellent communicator.' Okay. Let's hear it." product mock-up reel for HR: CV line glows, add role → send link → spoken answer, example transcript with ticks | content/2026-12-27-reel/ |
 | 2026-12-28 | POST (angle B) | You can't hear a CV. (TalkiePrep Hire + TalkiePrep Interview) — 7-day interview plan carousel for job seekers ("Your CV is the script.") with day tracker | content/2026-12-28-post/ |
 | 2026-12-29 | IDEAS | 5 options; recommended: TOEFL gives you seven sentences. You get one try at each. (TOEFL iBT, Listen and Repeat) | content/2026-12-29-ideas/ |
+| 2026-12-30 | POST (angle A) | TOEFL gives you seven sentences. You get one try at each. (TOEFL iBT, Listen and Repeat) — transcript teardown carousel: heard vs recorded, lost middle marked, 15 words → 3 chunks | content/2026-12-30-post/ |
