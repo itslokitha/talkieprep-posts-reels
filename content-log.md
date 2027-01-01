@@ -37,3 +37,4 @@
 | 2026-12-29 | IDEAS | 5 options; recommended: TOEFL gives you seven sentences. You get one try at each. (TOEFL iBT, Listen and Repeat) | content/2026-12-29-ideas/ |
 | 2026-12-30 | POST (angle A) | TOEFL gives you seven sentences. You get one try at each. (TOEFL iBT, Listen and Repeat) — transcript teardown carousel: heard vs recorded, lost middle marked, 15 words → 3 chunks | content/2026-12-30-post/ |
 | 2026-12-31 | REEL (EP. 09) | TOEFL gives you seven sentences. You get one try at each. (TOEFL iBT, Listen and Repeat) — "Read this once. Now say it back." play-along reel: sentence vanishes, 5-second mic countdown, lost middle marked, 3 chunks, clean repeat | content/2026-12-31-reel/ |
+| 2027-01-01 | POST (angle B) | TOEFL gives you seven sentences. You get one try at each. (TOEFL iBT, Listen and Repeat) — 7-day plan carousel with a growing sentence bar: 5 → 15 words, then all seven in a row | content/2027-01-01-post/ |
