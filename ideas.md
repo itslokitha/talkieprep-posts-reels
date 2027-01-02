@@ -47,3 +47,10 @@ Unused ideas from Day 1 land here. Copy one into MY IDEA in next-idea.md to use 
 - **« Ils ont » ou « ils sont » ? Un seul son. Deux phrases.** — DELF A2–B2, TCF, TEF (French, fully in French). Pronunciation: liaisons that change meaning. Day 2: A vs B. Reel hook: « Ils ont faim. Ils sont faim ? Un son change tout. 💀 ». Day 4: quiz « 1, 2 ou 3 ? ».
 - **You did all the talking. That's not a good sign.** — Cambridge B2 First Speaking Part 3 (English). Exam format: collaborate, hand over, decide together. Day 2: transcript teardown with talk-time bar. Reel hook: "2 minutes. 2 people. Only one is talking. ⏱️". Day 4: hand-over phrase bank.
 - **"Practise speaking more" is not a resolution.** — All exams, language chips. Mindset, best in early January: vague goals vs one recorded minute a day. Day 2: "Stop saying X / say this instead". Reel hook: "Your 2027 goal: 'speak better.' Better how?". Day 4: fill-in goal sheet.
+
+## From 2027-01-02
+
+- **You started in the past. You finished in the present.** — IELTS Part 2, Cambridge (English). Grammar: tense drift mid-story; three past verbs in your notes as anchors. Day 2: transcript teardown. Reel hook: "Last year I went… and then I am?? 💀". Day 4: quiz "1, 2 or 3?".
+- **„Ich rufe Sie morgen…" And? Your sentence isn't finished.** — Goethe A2–B1 (German). Separable verbs: the dropped prefix (an, mit, ein) and the modal-verb route. Day 2: myth-bust list. Reel hook: "One word is missing. ⏱️". Day 4: "Stop saying X / say this instead".
+- **"Está una mujer." No. Hay una mujer.** — DELE A2–B1 photo description (Spanish). Hay vs está. Day 2: red-pen marked answer (cream post). Reel hook: "First sentence. First mistake. 💀". Day 4: A vs B.
+- **The examiner cut you off. Good.** — All exams, language chips (lead example IELTS Part 2). Nerves: being stopped is timekeeping, not a verdict. Day 2: myth-bust list. Reel hook: "'Thank you. That's enough.' You think you failed. 💀". Day 4: "What I thought vs what was happening".
